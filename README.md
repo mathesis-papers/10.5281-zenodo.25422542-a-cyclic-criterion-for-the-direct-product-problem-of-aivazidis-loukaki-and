@@ -5,13 +5,15 @@
 For Problem 5.3 of Aivazidis, Loukaki and Müller (2024, p. 1280, equation (4.13) on p. 1279), we extend Ma and Zhang’s coprime equality (2026, Corollary 7, p. 4) to a necessary and sufficient test for arbitrary finite groups using conjugacy counts in each factor. Whenever the minimum common transversal probability is below one, every minimizing subgroup is cyclic of prime-power order. A group of order 128 answers Problem 5.8 negatively by excluding every cyclic subgroup of core index at most two. We also determine all minimizers for a generalized dihedral group over an abelian group of odd order with an arbitrary abelian direct factor.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25422543](https://doi.org/10.5281/zenodo.25422543)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25422542](https://doi.org/10.5281/zenodo.25422542)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [alm2024-coprime-transversal-probability](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alm2024-coprime-transversal-probability?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/alm2024-coprime-transversal-probability?version=1
+Haobo Ma, Wenlin Zhang (2026). A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula. Mathesis, version 1. https://doi.org/10.5281/zenodo.25422543
 
 ## Statement progress
 
