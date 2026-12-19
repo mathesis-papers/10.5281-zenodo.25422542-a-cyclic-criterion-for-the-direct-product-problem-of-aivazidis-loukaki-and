@@ -1,0 +1,433 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s1",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s1",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "We have $0=f(1)<f(2)<\\cdots<1$ and\n$f(st)\\le f(s)+f(t)$ for positive integers $s,t$, strictly if both exceed one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s10",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s10",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s10",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "Let $V=(\\mathbb Z/4\\mathbb Z)^2$ with standard basis $e_1,e_2$.\nLet $X=V\\rtimes\\langle z\\rangle$ where $|z|=8$ and $z$ acts by\n$T=\\left(\\begin{smallmatrix}0&1\\\\1&2\\end{smallmatrix}\\right)$.\nNo minimizing cyclic subgroup has core index at most two.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s11",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s11",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s11",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "For every $k\\ge0$ and $\\ell\\ge1$, the second question in\n\\cite[Problem 5.1, p.~1280]{ALM} has a positive answer for $\\ell$\nsingleton blocks and $k\\ell$ blocks of order two.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s2",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "If $H=UV$ is a subgroup with $U,V\\le X$, then\n\\[\n |H|d_X(H)\\le |U|d_X(U)+|V|d_X(V).\n\\]\nIf both factors are proper in $H$ and $H$ is nonnormal in $X$, then\n$d_X(H)<\\max\\{d_X(U),d_X(V)\\}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s3",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "If $\\tp(X)<1$, every minimizing subgroup is cyclic of prime-power order.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s4",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "For $U\\le H\\le X$ and $m=[H:U]$ one has\n$\\big||H|d_X(H)-|U|d_X(U)\\big|\\le f(m)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s5",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s5",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "Equality in (4.13) holds exactly when every pair above satisfies\n\\[\n F(g,k)\\le D_*=\\max\\{D(G),D(K)\\}.\n\\]\nIn general $D(G\\times K)$ is the maximum of $D_*$ and all the $F(g,k)$.\nWhen this maximum is positive the minimizing subgroups are exactly the\naxis subgroups attaining it and the $\\langle(g,k)\\rangle$ attaining it.\nWhen it is zero every subgroup minimizes.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s6",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "Among product subgroups the minimum is always $M$. If $M<1$ it occurs\nonly on axes, at the minimizers of factors whose powers equal $M$.\nIf $M=1$ every product subgroup attains it. For a nonempty family\nof pairwise coprime orders, with $N=\\prod_i|G_i|$, one has\n$\\tp(\\prod_iG_i)=\\min_i\\tp(G_i)^{N/|G_i|}$, with the same description\nof all minimizers.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s7",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "If involutions $g,k$ each attain the minimum in their factor through\ntheir order-two subgroups and both are noncentral, then $\\tp(G\\times K)<M$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s8",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s8",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s8",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "For $X=Y\\times B$ we have\n$\\tp(X)=2^{-m(n-1)/2}=\\tp(Y)^m$.\nThe minimizing subgroups are precisely $\\langle(ar,b)\\rangle$\nwith $a\\in A$, $b\\in B$ and $b^2=1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s9",
+      "contributor": null,
+      "identity": "collected:alm2024-coprime-transversal-probability:1:s9",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+      },
+      "lineage": "collected:alm2024-coprime-transversal-probability:s9",
+      "macros": {
+        "\\tp": "\\operatorname{tp}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alm2024-coprime-transversal-probability",
+      "scope": "in_scope",
+      "statement": "The sufficiency direction of \\cite[Theorem 4.13(ii), p.~1270]{ALM}\nfails for $S_3\\times C_4$. For the whole family of Theorem~\\ref{dih},\n$\\tp(X)\\le\\operatorname{cp}(X)$ with equality exactly for $S_3$,\nas predicted in \\cite[Problem 5.5, p.~1280]{ALM}.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+      "toolchain": null,
+      "version": 1,
+      "work": "alm2024-coprime-transversal-probability"
+    }
+  ]
+}

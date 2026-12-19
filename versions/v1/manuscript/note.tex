@@ -1,0 +1,350 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A cyclic criterion for the direct product problem of Aivazidis, Loukaki and M\"uller extending Ma and Zhang's coprime formula},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Common transversal probability; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\tp}{tp}
+\title{A cyclic criterion for the direct product problem of Aivazidis, Loukaki and M\"uller extending Ma and Zhang's coprime formula}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For Problem~5.3 of Aivazidis, Loukaki and M\"uller (2024, p.~1280, equation (4.13) on p.~1279), we extend Ma and Zhang's coprime equality (2026, Corollary~7, p.~4) to a necessary and sufficient test for arbitrary finite groups using conjugacy counts in each factor. Whenever the minimum common transversal probability is below one, every minimizing subgroup is cyclic of prime-power order. A group of order 128 answers Problem~5.8 negatively by excluding every cyclic subgroup of core index at most two. We also determine all minimizers for a generalized dihedral group over an abelian group of odd order with an arbitrary abelian direct factor.
+\end{abstract}
+
+\section{The direct product problem}
+Which subgroups can minimize common transversal probability in a direct
+product? We show that below one every minimizer is cyclic of prime-power
+order. This reduces the equality question to counting conjugates of powers
+in the two factors separately.
+
+For $H\le X$ with $X$ finite, let $P_X(H)$ be the probability that a
+uniformly chosen left transversal of $H$ is also a right transversal.
+Thus we divide the number of subsets meeting every left and every right
+coset once by $|H|^{[X:H]}$. Write $\tp(X)=\min_{H\le X}P_X(H)$.
+Aivazidis, Loukaki and M\"uller \cite[Problem 5.3, p.~1280]{ALM} ask
+\emph{Characterise equality in (4.13). In particular, equality should hold if
+$(|G|,|K|)=1$}. Their bound \cite[Corollary 4.18, p.~1279]{ALM} is
+\[
+ \tp(G\times K)\le M,\qquad M=\min\{\tp(G)^{|K|},\tp(K)^{|G|}\}.
+\]
+Ma and Zhang \cite[\S4, Lemma 6 and Corollary 7, p.~4]{MZ} prove the
+coprime assertion by splitting subgroups and counting grid permutations.
+We apply the grid inequality within a single group, to subgroups whose
+set product need not be direct. Theorem~\ref{test} then treats shared primes.
+
+\section{Reduction to cyclic subgroups}
+For $x\in X$ put $H^x=xHx^{-1}$ and $t_H(x)=[H:H\cap H^x]$.
+For integers $t\ge1$ set $a(t)=t!/t^t$ and
+$f(t)=-\log(a(t))/t$, using natural logarithms. Define
+\begin{equation}\label{score}
+ d_X(H)=-\frac{\log P_X(H)}{|X|}
+ =\frac{1}{|H|}\mathbb E_{x\in X} f(t_H(x)),
+\end{equation}
+where the average is uniform. Indeed, in $HxH$ there are $t=t_H(x)$
+left cosets and as many right cosets. Each left coset $hxH$ meets every
+right coset $Hxk$ in a translate of $xH\cap Hx$, of size $|H|/t$.
+Matching the cosets and choosing one element per matched pair gives
+$t!(|H|/t)^t$ possibilities. Thus $P_X(H)$ is the product of $a(t)$
+over double cosets \cite[Proposition 3.2, p.~1242]{ALM}.
+Each contributes $|H|t$ terms to the sum in \eqref{score}.
+In particular $d_X(H)=0$ exactly when $H$ is normal.
+
+\begin{lemma}\label{weight}
+We have $0=f(1)<f(2)<\cdots<1$ and
+$f(st)\le f(s)+f(t)$ for positive integers $s,t$, strictly if both exceed one.
+\end{lemma}
+\begin{proof}
+The integral of $\log x$ from $1$ to $t$ gives $f(t)\le1-1/t$.
+With $b_j=j\log(1+1/j)$, $f(t)$ is the average of $0,b_1,\ldots,b_{t-1}$
+by telescoping. These terms increase strictly since
+$b_j=\int_0^1 j/(j+u)\,du$.
+The other inequality is Brualdi's factorial inequality
+\cite[(3.7), p.~479]{B}. As in \cite[Lemma 6]{MZ}, permute each row
+of an $s$ by $t$ grid and then each column. The final column of each entry
+recovers the row permutations, after which the column permutations are
+determined. Thus $(t!)^s(s!)^t\le(st)!$, strictly when $s,t>1$ since
+two entries of the same row cannot end in the same column. Taking logarithms
+gives the claim.
+\end{proof}
+
+\begin{lemma}\label{set}
+If $H=UV$ is a subgroup with $U,V\le X$, then
+\[
+ |H|d_X(H)\le |U|d_X(U)+|V|d_X(V).
+\]
+If both factors are proper in $H$ and $H$ is nonnormal in $X$, then
+$d_X(H)<\max\{d_X(U),d_X(V)\}$.
+\end{lemma}
+\begin{proof}
+The set $(U\cap U^x)(V\cap V^x)$ lies in $H\cap H^x$ and has size at least
+$|U\cap U^x|\,|V\cap V^x|/|U\cap V|$. Hence $t_H(x)\le t_U(x)t_V(x)$.
+Apply Lemma~\ref{weight} and average.
+For proper factors both coefficients after division by $|H|$ are at most
+$1/2$. If both factors are nonnormal, some $x$ lies outside both normalizers
+(two proper subgroups cannot cover a group, as seen by multiplying elements
+unique to each in the nonnested case). At this $x$ the weight inequality
+is strict. If one is normal its term vanishes and the other is positive.
+\end{proof}
+
+\begin{theorem}\label{cyclic}
+If $\tp(X)<1$, every minimizing subgroup is cyclic of prime-power order.
+\end{theorem}
+\begin{proof}
+Let $H$ minimize, so $H$ is nonnormal and maximizes $d_X$.
+If exactly two primes divide $|H|$, the product of Sylow subgroups
+for the two primes has size $|H|$, contrary to Lemma~\ref{set}.
+A noncyclic $p$-group has two distinct maximal subgroups, since otherwise
+an element outside the unique maximal subgroup generates the group.
+They are normal of index $p$ in the $p$-group and their product is the
+whole group, again impossible.
+
+If at least three primes divide $|H|$, choose a cyclic subgroup $C\le H$
+of prime-power order nonnormal in $X$. Indeed each element is
+a product of powers of itself of prime-power order. If all the cyclic
+subgroups they generate were normal, $H$ would be normal.
+Now $[H:C]\ge6$, and at least half of $X$ lies outside $N_X(C)$. Hence
+\[
+ d_X(C)\ge\frac{f(2)}{2|C|}=\frac{\log2}{4|C|}
+ >\frac1{6|C|}\ge\frac1{|H|}>d_X(H).
+\]
+Here $\log2>2/3$ follows by integrating the tangent line to $1/x$
+at $3/2$ over $[1,2]$. This exhausts the possibilities.
+\end{proof}
+
+\begin{corollary}\label{chain}
+For $U\le H\le X$ and $m=[H:U]$ one has
+$\big||H|d_X(H)-|U|d_X(U)\big|\le f(m)$.
+\end{corollary}
+\begin{proof}
+We have $t_H(x)\le m t_U(x)$ by inclusion of intersections.
+Also $[U:U\cap H^x]\le t_H(x)$ and
+$[U\cap H^x:U\cap U^x]\le[H^x:U^x]=m$.
+Thus $t_U(x)\le m t_H(x)$. Apply Lemma~\ref{weight} both ways in
+\eqref{score}. This gives an index-dependent comparison for
+\cite[Problem 5.7, p.~1281]{ALM}.
+\end{proof}
+
+\section{An equality test using the factors}
+Write $D(X)=\max_{H\le X} d_X(H)$.
+By Theorem~\ref{cyclic} we can compute it on cyclic prime-power
+subgroups and the identity alone. For a prime $p$, choose elements
+$g\in G,k\in K$ of orders $p^a,p^b$, respectively, with $a,b\ge1$.
+Set $e=\max(a,b)$, $q=p^e$. For $0\le j\le e$ put $s=p^{e-j}$
+and for each unit $u$ modulo $p^j$ define
+\[
+ c_G(g,j,u)=\frac{\#\{x\in G:xg^sx^{-1}=g^{su}\}}{|G|}.
+\]
+Define $c_K$ similarly, with the same $s$. Use one residue for modulus
+one. Set
+\[
+ B_j=\sum_{u\in(\mathbb Z/p^j\mathbb Z)^\times}
+ c_G(g,j,u)c_K(k,j,u),\qquad B_{e+1}=0,\qquad
+ F(g,k)=\frac1q\sum_{j=0}^e(B_j-B_{j+1})f(p^{e-j}).
+\]
+Each count in a factor is zero or the order of the centralizer of the
+corresponding power. Thus the test uses conjugacy and centralizer data.
+
+\begin{theorem}\label{test}
+Equality in (4.13) holds exactly when every pair above satisfies
+\[
+ F(g,k)\le D_*=\max\{D(G),D(K)\}.
+\]
+In general $D(G\times K)$ is the maximum of $D_*$ and all the $F(g,k)$.
+When this maximum is positive the minimizing subgroups are exactly the
+axis subgroups attaining it and the $\langle(g,k)\rangle$ attaining it.
+When it is zero every subgroup minimizes.
+\end{theorem}
+\begin{proof}
+For $C=\langle(g,k)\rangle$ and uniform $z=(x,y)$, the intersection
+$C\cap C^z$ has order at least $p^j$ precisely when $z$ normalizes
+the unique subgroup of order $p^j$ in $C$. This means that conjugation
+sends its generator $(g^s,k^s)$ to a unit power of itself. The exponent
+is unique modulo $p^j$ because one coordinate has order $p^j$.
+Independence gives probability $B_j$, so the exact order $p^j$ has
+probability $B_j-B_{j+1}$. Equation~\eqref{score} gives $d_{G\times K}(C)=F(g,k)$.
+On an axis $d_{G\times K}(U\times1)=d_G(U)$, and similarly on the other.
+These exhaust the candidates by Theorem~\ref{cyclic}. Finally
+$M=\exp(-|G||K|D_*)$.
+\end{proof}
+
+\begin{corollary}\label{axes}
+Among product subgroups the minimum is always $M$. If $M<1$ it occurs
+only on axes, at the minimizers of factors whose powers equal $M$.
+If $M=1$ every product subgroup attains it. For a nonempty family
+of pairwise coprime orders, with $N=\prod_i|G_i|$, one has
+$\tp(\prod_iG_i)=\min_i\tp(G_i)^{N/|G_i|}$, with the same description
+of all minimizers.
+\end{corollary}
+\begin{proof}
+Apply Lemma~\ref{set} to the two axes of $U\times V$. When both are
+nontrivial the strict comparison excludes a nonnormal product from
+minimizing among products. Normal products have probability one.
+For coprime orders there are no pairs in Theorem~\ref{test}, giving
+Ma and Zhang's equality. Induct by adjoining one factor at a time,
+which raises the previous terms to the new factor's order.
+This gives equality in \cite[(4.12), p.~1279]{ALM}.
+\end{proof}
+
+\begin{corollary}\label{invol}
+If involutions $g,k$ each attain the minimum in their factor through
+their order-two subgroups and both are noncentral, then $\tp(G\times K)<M$.
+\end{corollary}
+\begin{proof}
+Put $u=|C_G(g)|/|G|$ and $v=|C_K(k)|/|K|$, where $C$ denotes a
+centralizer. The two axis values of $d$ are $(1-u)f(2)/2$ and
+$(1-v)f(2)/2$, while the diagonal gives $(1-uv)f(2)/2$, strictly larger
+than both. For example, two transpositions in $S_3\times S_3$ give
+$2^{-8}<2^{-6}=M$ by $u=v=1/3$ and $\tp(S_3)=1/2$
+\cite[Corollary 3.7 and Lemma 4.2(ii)]{ALM}.
+\end{proof}
+
+\section{An abelian factor of arbitrary order}
+Let $A,B$ be finite abelian groups of orders $n,m$, respectively, with
+$n>1$ odd. Write $Y=A\rtimes\langle r\rangle$ with $r$ of order two
+acting by inversion. For cyclic $A$ and $B=1$ or $C_2$ the values below
+follow from \cite[Lemma 4.2(ii), pp.~1256--1257]{ALM}, since inversion
+fixes $C_2$ and $C_n\times C_2$ is cyclic.
+
+\begin{theorem}\label{dih}
+For $X=Y\times B$ we have
+$\tp(X)=2^{-m(n-1)/2}=\tp(Y)^m$.
+The minimizing subgroups are precisely $\langle(ar,b)\rangle$
+with $a\in A$, $b\in B$ and $b^2=1$.
+\end{theorem}
+\begin{proof}
+Each listed involution has centralizer of order $2m$, since only the
+identity of $A$ is fixed by inversion. Its subgroup has
+$d=(1-1/n)f(2)/2\ge\log(2)/6$.
+By Theorem~\ref{cyclic} it suffices to compare cyclic prime-power
+subgroups $H$. Outside $A\times B$ a generator has the form $(ar,b)$
+with $b$ of $2$-power order. Its square is central, so $t_H(x)\le2$.
+The centralizer of the generator still has order $2m$. Hence
+$d_X(H)\le(1-1/n)f(2)/|H|$, strictly below the candidate for $|H|>2$.
+
+Inside $A\times B$ a noncentral generator has odd order $h\ge3$,
+and at least half of $X$ normalizes $H$. Thus $d_X(H)\le f(h)/(2h)$.
+For $h\ge5$ this is less than $1/10<\log(2)/6$. For $h=3$ it is
+at most $\log(9/2)/18<\log(2)/6$. Central subgroups give zero.
+Exponentiating yields the value, and setting $B=1$ proves the second
+equality.
+\end{proof}
+
+\begin{corollary}\label{consequences}
+The sufficiency direction of \cite[Theorem 4.13(ii), p.~1270]{ALM}
+fails for $S_3\times C_4$. For the whole family of Theorem~\ref{dih},
+$\tp(X)\le\operatorname{cp}(X)$ with equality exactly for $S_3$,
+as predicted in \cite[Problem 5.5, p.~1280]{ALM}.
+\end{corollary}
+\begin{proof}
+Quotienting $S_3\times C_4$ by the central subgroup $1\times C_2$
+gives $S_3\times C_2$, dihedral of order twelve, denoted $D_6$ in
+\cite{ALM}. Yet the theorem above gives $1/16$ in place of $1/4$.
+For the commuting probability $\operatorname{cp}$, the abelian factor
+has no effect. In $Y$ the identity, the $n-1$ other elements of $A$
+and the $n$ reflections have centralizer sizes $2n,n,2$ respectively.
+Thus $\operatorname{cp}(X)=(n+3)/(4n)>1/4$. For $n\ge5$ or $m\ge2$
+the transversal probability is at most $1/4$, and for $n=3,m=1$
+both equal $1/2$.
+\end{proof}
+
+\section{The core condition}
+Problem 5.8 of \cite[p.~1281]{ALM} asks whether some minimizing cyclic
+$p$-subgroup $H$ always satisfies $[H:\operatorname{core}_X(H)]\le p$,
+where the core is the intersection of all conjugates. Theorem~\ref{cyclic}
+gives the cyclic conclusion for every nontrivial finite group (if
+$\tp=1$, any subgroup of prime order works). The full question has
+a negative answer.
+
+\begin{proposition}\label{core}
+Let $V=(\mathbb Z/4\mathbb Z)^2$ with standard basis $e_1,e_2$.
+Let $X=V\rtimes\langle z\rangle$ where $|z|=8$ and $z$ acts by
+$T=\left(\begin{smallmatrix}0&1\\1&2\end{smallmatrix}\right)$.
+No minimizing cyclic subgroup has core index at most two.
+\end{proposition}
+\begin{proof}
+We have $T^2=I+2\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$
+and $T^4=I$ modulo four. Thus $|X|=128$ and $z^4$ is central.
+All involutions lie in $2V\times\langle z^4\rangle$ by projection onto
+$\langle z\rangle$. On this subgroup $z^2$ acts trivially, so each
+involution has at most two conjugates. Its subgroup has
+$d\le f(2)/4$. The same bound holds for any subgroup of order at
+least four with core index at most two, since then $t_H(x)\le2$.
+Thus all these probabilities are at least $2^{-16}$.
+
+For $H=\langle e_1\rangle$ the four powers $T^i$, $0\le i<4$, send
+$e_1$ to $(1,0),(0,1),(1,2),(2,1)$ respectively. The intersection
+orders with $H$ are $4,1,2,1$, each case occurring for $32$ conjugating
+elements. The nontrivial weights therefore occur on $64/16=4$ double
+cosets with $t=4$ and $32/8=4$ with $t=2$. Consequently
+\[
+ \tp(X)\le P_X(H)=a(4)^4a(2)^4=(3/64)^4<2^{-16}.
+\]
+\end{proof}
+
+\begin{corollary}\label{blocks}
+For every $k\ge0$ and $\ell\ge1$, the second question in
+\cite[Problem 5.1, p.~1280]{ALM} has a positive answer for $\ell$
+singleton blocks and $k\ell$ blocks of order two.
+\end{corollary}
+\begin{proof}
+Each constant doubly stochastic block of size two has permanent $1/2$,
+so the block diagonal permanent is $2^{-k\ell}$. For $k>0$ take
+$A=C_{2k+1}$ and $B=C_\ell$ in Theorem~\ref{dih}. The reflection
+subgroup has this probability. Its normalizer has order $2\ell$, giving
+$\ell$ singleton double cosets in coset units and $k\ell$ of size two.
+For $k=0$ take the trivial subgroup in $C_\ell$.
+\end{proof}
+
+\paragraph{Lean and finite checks.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean}{\nolinkurl{CoprimeProduct.lean}},
+the theorem \texttt{CoprimeProduct.result} in
+\nolinkurl{D5.S3.FiniteGroups.TransversalProbability} proves the numerical
+two-factor equality for coprime orders in Corollary~\ref{axes}.
+The reduction, general criterion, minimizer descriptions, iteration
+and applications have written proofs. The accompanying finite checks
+compare exact probabilities in examples of Theorems~\ref{test}
+and~\ref{dih} and test the core obstruction in Proposition~\ref{core}.
+
+
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{ALM}
+S.~Aivazidis, M.~Loukaki and T.~W.~M\"uller,
+\emph{On the common transversal probability},
+J. Group Theory \textbf{27} (2024), 1233--1285.
+\href{https://doi.org/10.1515/jgth-2024-0030}{doi:10.1515/jgth-2024-0030}.
+Preprint \href{https://arxiv.org/abs/2209.00986v2}{arXiv:2209.00986v2},
+Problem 5.3, p.~37.
+\bibitem{B}
+R.~A.~Brualdi, \emph{Permanent of the direct product of matrices},
+Pacific J. Math. \textbf{16} (1966), 471--482.
+\href{https://doi.org/10.2140/pjm.1966.16.471}{doi:10.2140/pjm.1966.16.471}.
+\bibitem{MZ}
+H.~Ma and W.~Zhang, \emph{Normal-extension monotonicity: Problem 5.2
+of Aivazidis, Loukaki and M\"uller (arXiv:2209.00986v2, p.~37)},
+version 2 (2026), \S4, p.~4.
+\href{https://doi.org/10.5281/zenodo.24410085}{doi:10.5281/zenodo.24410085}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

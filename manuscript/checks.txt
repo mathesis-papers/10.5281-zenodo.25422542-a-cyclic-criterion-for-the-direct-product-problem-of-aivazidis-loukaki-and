@@ -1,0 +1,15 @@
+A B second_dihedral subgroups minimum minimizers
+(3,) (1,) False 6 1/2 3
+(3,) (2,) False 16 1/4 6
+(3,) (3,) False 14 1/8 3
+(3,) (4,) False 26 1/16 6
+(3,) (5,) False 12 1/32 3
+(3,) (6,) False 36 1/64 6
+(3,) (2, 2) False 54 1/16 12
+(5,) (2,) False 22 1/16 10
+(5,) (5,) False 20 1/1024 5
+(9,) (3,) False 36 1/4096 9
+(3, 3) (3,) False 72 1/4096 9
+(3,) (3,) True 60 1/256 9
+Cyclic subgroups including identity, core index <= 2 count, restricted minimum, witness
+52 28 1/65536 81/16777216

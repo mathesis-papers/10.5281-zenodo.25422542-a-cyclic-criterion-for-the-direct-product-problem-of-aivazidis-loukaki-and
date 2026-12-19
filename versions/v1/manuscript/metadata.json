@@ -1,0 +1,23 @@
+{
+  "id": "alm2024-coprime-transversal-probability",
+  "revision": 1,
+  "problem_ids": [
+    "alm2024-coprime-transversal-probability"
+  ],
+  "topic": "Equality in the direct product bound for common transversal probability, Problem 5.3",
+  "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "abstract": "For Problem 5.3 of Aivazidis, Loukaki and Müller (2024, p. 1280, equation (4.13) on p. 1279), we extend Ma and Zhang’s coprime equality (2026, Corollary 7, p. 4) to a necessary and sufficient test for arbitrary finite groups using conjugacy counts in each factor. Whenever the minimum common transversal probability is below one, every minimizing subgroup is cyclic of prime-power order. A group of order 128 answers Problem 5.8 negatively by excluding every cyclic subgroup of core index at most two. We also determine all minimizers for a generalized dihedral group over an abelian group of odd order with an arbitrary abelian direct factor.",
+  "summary": "Cyclic subgroups of prime-power order suffice for the minimum. Matching conjugation exponents in the two factors gives an equality criterion for all finite direct products of two groups. A group of order 128 shows that the extra core bound in Problem 5.8 can fail.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+}

@@ -1,21 +1,36 @@
-# Mathesis paper template
+# A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula
 
-One repository for one exact Mathesis paper version. This template has no selected paper or public books. The pinned upstream examples remain in `books/` for local reference and are hidden from every publication command.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+For Problem 5.3 of Aivazidis, Loukaki and Müller (2024, p. 1280, equation (4.13) on p. 1279), we extend Ma and Zhang’s coprime equality (2026, Corollary 7, p. 4) to a necessary and sufficient test for arbitrary finite groups using conjugacy counts in each factor. Whenever the minimum common transversal probability is below one, every minimizing subgroup is cyclic of prime-power order. A group of order 128 answers Problem 5.8 negatively by excluding every cyclic subgroup of core index at most two. We also determine all minimizers for a generalized dihedral group over an abelian group of odd order with an arbitrary abelian direct factor.
 
-Start an executable Lean workspace with pinned Mathlib and trusted proof CI:
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 1
+- Mathesis record: [alm2024-coprime-transversal-probability](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alm2024-coprime-transversal-probability?version=1)
 
-```sh
-bash docs/layer-mathesis/mathesis harness-setup --repository OWNER/PAPER --branch main
-```
+## How to cite
 
-[Runnable harness, exact source admission and tests](docs/layer-mathesis/HARNESS.md) ·
-[Contribute a proof with your editor or AI · 提交证明](docs/layer-mathesis/CONTRIBUTE.md).
-One main theorem is optional; a paper may have multiple targets. Trureturing is
-an optional pinned profile. The included Lean demo is a non-credit engineering
-test, separate from the research registry.
+Haobo Ma, Wenlin Zhang (2026). A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/alm2024-coprime-transversal-probability?version=1
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+## Statement progress
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Lemma (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Proposition (s10) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Corollary (s11) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Lemma (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Theorem (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Theorem (s5) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Corollary (s6) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Corollary (s7) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Theorem (s8) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+| Corollary (s9) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean) | No public receipt |
+
+## Prove a result from this paper
+
+For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
+
+Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.

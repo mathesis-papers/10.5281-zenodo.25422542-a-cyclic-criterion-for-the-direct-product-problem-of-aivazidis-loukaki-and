@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 85647,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "206685f25857cb6ee6f39fe23b012c311597b776ef4baca0e6af6d0f09d581c8",
+      "sha256": "206685f25857cb6ee6f39fe23b012c311597b776ef4baca0e6af6d0f09d581c8"
+    },
+    "source": {
+      "bytes": 11196,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "079157bab231ab53ea99137862843d57900171a1b320c52f9acfcf29570d913e",
+      "sha256": "079157bab231ab53ea99137862843d57900171a1b320c52f9acfcf29570d913e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For Problem 5.3 of Aivazidis, Loukaki and Müller (2024, p. 1280, equation (4.13) on p. 1279), we extend Ma and Zhang’s coprime equality (2026, Corollary 7, p. 4) to a necessary and sufficient test for arbitrary finite groups using conjugacy counts in each factor. Whenever the minimum common transversal probability is below one, every minimizing subgroup is cyclic of prime-power order. A group of order 128 answers Problem 5.8 negatively by excluding every cyclic subgroup of core index at most two. We also determine all minimizers for a generalized dihedral group over an abelian group of odd order with an arbitrary abelian direct factor.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "799c475f9f02d5aa903ac73a98b7a91d5fec9a4a",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 85647,
+      "sha256": "206685f25857cb6ee6f39fe23b012c311597b776ef4baca0e6af6d0f09d581c8",
+      "url": "/api/v1/collected-papers/alm2024-coprime-transversal-probability/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T16:31:09.792669689Z",
+    "record": "alm2024-coprime-transversal-probability",
+    "repository_name": "10.5281-zenodo.25422542-a-cyclic-criterion-for-the-direct-product-problem-of-aivazidis-loukaki-and",
+    "source": {
+      "bytes": 11196,
+      "sha256": "079157bab231ab53ea99137862843d57900171a1b320c52f9acfcf29570d913e",
+      "url": "/api/v1/collected-papers/alm2024-coprime-transversal-probability/files/source?version=1"
+    },
+    "title": "A cyclic criterion for the direct product problem of Aivazidis, Loukaki and Müller extending Ma and Zhang’s coprime formula",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T16:31:09.792669689Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "alm2024-coprime-transversal-probability"
+  }
+}

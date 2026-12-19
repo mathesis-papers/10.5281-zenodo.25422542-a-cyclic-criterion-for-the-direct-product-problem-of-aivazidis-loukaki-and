@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25422542-a-cyclic-criterion-for-the-direct-product-problem-of-aivazidis-loukaki-and/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25422542-a-cyclic-criterion-for-the-direct-product-problem-of-aivazidis-loukaki-and/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25422542-a-cyclic-criterion-for-the-direct-product-problem-of-aivazidis-loukaki-and",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25422542-a-cyclic-criterion-for-the-direct-product-problem-of-aivazidis-loukaki-and/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "alm2024-coprime-transversal-probability"
+}
